@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Obyektivka tuzgich</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Obyektivka tuzgich</h1>
+<p class="note">Ma’lumotlar faqat brauzeringizda qayta ishlanadi: serverga yuborilmaydi va saqlanmaydi. Sahifa yopilsa, ular o‘chadi.</p>
+<form id="form" novalidate>
+<fieldset><legend>Shaxsiy ma’lumotlar</legend><div class="grid" id="personal"></div>
+<label>Rasm 3×4 (JPG yoki PNG)<input type="file" id="photo" accept="image/jpeg,image/png"></label></fieldset>
+<fieldset><legend>Mehnat faoliyati</legend><div id="jobs"></div><button type="button" id="addJob">+ Ish joyi qo‘shish</button></fieldset>
+<fieldset><legend>Yaqin qarindoshlar</legend><div id="relatives"></div><button type="button" id="addRelative">+ Qarindosh qo‘shish</button></fieldset>
+<fieldset><legend>Hujjat</legend>
+<label>Sarlavhalar alifbosi<select id="script"><option value="latin">Lotin</option><option value="cyrillic">Kirill</option></select></label>
+<p class="note">Siz kiritgan matn o‘zgartirilmaydi, uni tanlangan alifboda yozing.</p>
+<button class="primary">Word faylini yuklab olish</button><p id="status" role="status"></p></fieldset>
+</form>
+</main>
+<script src="vendor/docx.js"></script><script src="document.js"></script><script src="app.js"></script>
+</body>
+</html>

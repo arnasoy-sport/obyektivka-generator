@@ -1,0 +1,8 @@
+{
+  "name": "obyektivka-generator",
+  "version": "0.1.0",
+  "description": "Private, offline generator of Uzbek obyektivka (ma'lumotnoma) Word documents",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "test": "node --test" }
+}
